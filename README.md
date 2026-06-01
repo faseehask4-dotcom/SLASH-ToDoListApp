@@ -58,5 +58,6 @@ LEARNING OUTCOMES:
 - Creating menu-driven applications
 - Basic input validation
 
-Author
+Author:
+
 Developed as part of a python programming internship.
