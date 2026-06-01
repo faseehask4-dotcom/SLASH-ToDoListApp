@@ -59,5 +59,4 @@ LEARNING OUTCOMES:
 - Basic input validation
 
 Author
-
-Shaik Faseeha
+Developed as part of a python programming internship.
